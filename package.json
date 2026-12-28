@@ -49,10 +49,10 @@
     "@types/unist": "^3.0.3",
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "mdast-util-directive": "^3.2.1",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "unist-util-visit": "^5.2.0",
     "wrangler": "^4.177.0"
   },
